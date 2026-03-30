@@ -1,8 +1,8 @@
-# StarLord - Partage sécurisé de mots de passe
+# PEX - Partage sécurisé de mots de passe
 
 Application web sécurisée pour partager des mots de passe de manière temporaire et chiffrée.
 
-## 🚀 Fonctionnalités
+## Fonctionnalités
 
 - **Chiffrement Sodium** : Les mots de passe sont chiffrés avec libsodium (cryptographie moderne)
 - **Expiration temporelle** : Configurez la durée de validité (10 min à 1 mois)
@@ -12,7 +12,7 @@ Application web sécurisée pour partager des mots de passe de manière temporai
 - **Interface responsive** : Design moderne avec Bootstrap 5
 - **Suppression automatique** : Nettoyage des mots de passe expirés
 
-## 📋 Prérequis
+## Prérequis
 
 - PHP 8.2 ou supérieur
 - MariaDB/MySQL
@@ -20,7 +20,7 @@ Application web sécurisée pour partager des mots de passe de manière temporai
 - Extension PHP PDO MySQL
 - Serveur SMTP pour l'envoi d'emails
 
-## 🔧 Installation
+## Installation
 
 ### 1. Cloner/déployer le projet
 
@@ -98,7 +98,7 @@ starlord/
 └── README.md             # Cette documentation
 ```
 
-## 🔒 Sécurité
+## Sécurité
 
 ### Mesures implémentées
 
@@ -139,7 +139,7 @@ MAIL_SMTP_PORT=587
 
 Utilisez les paramètres fournis par votre hébergeur.
 
-## 🎨 Personnalisation
+## Personnalisation
 
 ### Logo
 
@@ -163,7 +163,7 @@ Modifiez les variables CSS dans `assets/css/style.css` :
 }
 ```
 
-## 📝 Utilisation
+## Utilisation
 
 ### Créer un mot de passe
 
@@ -183,7 +183,7 @@ Modifiez les variables CSS dans `assets/css/style.css` :
 
 Cliquez sur "Supprimer le mot de passe" en bas de la page de visualisation.
 
-## 🐛 Dépannage
+## Dépannage
 
 ### Les emails ne s'envoient pas
 
@@ -205,19 +205,3 @@ Générez une nouvelle clé Sodium :
 ```php
 <?php echo base64_encode(sodium_crypto_secretbox_keygen());
 ```
-
-## 📄 Licence
-
-Ce projet est sous licence MIT. Libre d'utilisation et de modification.
-
-## 🤝 Contribution
-
-Les contributions sont les bienvenues ! N'hésitez pas à ouvrir une issue ou une pull request.
-
-## 📞 Support
-
-Pour toute question ou problème, créez une issue sur le dépôt GitHub.
-
----
-
-**Développé avec ❤️ pour la sécurité de vos mots de passe**
